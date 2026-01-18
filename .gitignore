@@ -1,0 +1,40 @@
+# Do not include sensitive or local-only files
+myREADME.md
+.env
+.venv/
+.gitignore/
+1/
+
+# Python cache & build artifacts
+__pycache__/
+app/__pycache__/
+router/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+*.egg
+build/
+dist/
+
+# Logs
+*.log
+
+# IDE/editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Docker
+*.pid
+*.sock
+
+# Models (large files, binaries)
+models/
+outputs/
+
+# Gradio temporary files
+gradio_app/__pycache__/
+
+piper/
